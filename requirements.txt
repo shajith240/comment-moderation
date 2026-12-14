@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+pyarrow
+fastapi
+uvicorn
+httpx
+joblib
+matplotlib

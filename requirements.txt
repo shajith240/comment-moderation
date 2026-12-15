@@ -6,3 +6,4 @@ uvicorn
 httpx
 joblib
 matplotlib
+pytest
